@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Zahra's Heart System ❤️</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="background"></div>
+
+<div class="particles"></div>
+
+
+<main id="game">
+<section class="scene active" id="language">
+
+
+<div class="system-box">
+
+
+<h1>
+❤️ Welcome
+</h1>
+
+
+<p>
+Choose your language
+</p>
+
+
+<button id="englishBtn">
+🇬🇧 English
+</button>
+
+
+<button id="arabicBtn">
+🇩🇿 العربية
+</button>
+
+
+</div>
+
+
+</section>
+
+
+<!-- =========================
+SCENE 1 : HEART SECURITY
+========================= -->
+
+
+<section class="scene" id="security">
+
+
+<div class="system-box">
+
+
+<div class="icon">
+❤️
+</div>
+
+
+<h1>
+HEART OS
+</h1>
+
+
+<h3>
+Security System v1.0
+</h3>
+
+
+<p id="scanText">
+
+Scanning visitor...
+
+</p>
+
+
+<button id="scanBtn">
+
+Start Scan
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+<!-- =========================
+NEW SCENE : ZAHRA PROFILE
+========================= -->
+
+<section class="scene" id="profile">
+
+<div class="system-box">
+
+<h1>
+Zahra Profile Analysis 🌸
+</h1>
+
+<p id="profileText">
+Loading information...
+</p>
+
+
+<div class="profile-stats">
+
+<button class="stat">
+Smile Power ✨
+</button>
+
+<button class="stat">
+Cute Level 🌸
+</button>
+
+<button class="stat">
+Heart Theft 💗
+</button>
+
+</div>
+
+
+<button id="profileNext">
+Continue
+</button>
+
+
+</div>
+
+</section>
+
+<!-- =========================
+NEW SCENE : HEART COURT
+========================= -->
+
+<section class="scene" id="court">
+
+<div class="system-box">
+
+<h1>
+⚖️ Heart Court
+</h1>
+
+
+<p id="courtText">
+
+Case #001
+
+<br><br>
+
+The system has detected a serious crime...
+
+</p>
+
+
+<div class="charges">
+
+
+<button class="charge">
+💗 Stealing my heart
+</button>
+
+
+<button class="charge">
+😂 Making me smile too much
+</button>
+
+
+<button class="charge">
+🌸 Being too cute
+</button>
+
+
+</div>
+
+
+
+<button id="verdictBtn">
+
+Accept Verdict
+
+</button>
+
+
+<p id="verdict">
+
+</p>
+
+
+</div>
+
+</section>
+<!-- =========================
+SCENE 2 : QUESTIONS
+========================= -->
+
+
+<section class="scene" id="quiz">
+
+
+<div class="system-box">
+
+
+<h1>
+Identity Check 🔐
+</h1>
+
+
+<p id="question">
+
+Who stole my heart?
+
+</p>
+
+
+
+<div class="answers">
+
+
+<button class="answer">
+A random person
+</button>
+
+
+<button class="answer correct">
+Zahra ❤️
+</button>
+
+
+<button class="answer">
+My cat 🐱
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- =========================
+SCENE 3 : HEART SCANNER
+========================= -->
+
+
+<section class="scene" id="scanner">
+
+
+<div class="system-box">
+
+
+<h1>
+Heart Capacity Test 💗
+</h1>
+
+
+<p>
+How much space do you take in my heart?
+</p>
+
+
+<input 
+type="range"
+min="0"
+max="100"
+value="50"
+id="loveRange">
+
+
+<h2 id="percentage">
+50%
+</h2>
+
+
+<p id="rangeMessage">
+
+Increase it...
+
+</p>
+
+
+<button id="continueScanner">
+
+Continue
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<!-- =========================
+NEW SCENE : MEMORY VAULT
+========================= -->
+
+
+<section class="scene" id="vault">
+
+
+<div class="system-box">
+
+
+<h1>
+📖 Memory Vault
+</h1>
+
+
+<p>
+Three hidden messages are waiting for you...
+</p>
+
+
+
+<div class="vault-cards">
+
+
+<button class="memory">
+🔒
+<br>
+A reason I smile
+</button>
+
+
+
+<button class="memory">
+🔒
+<br>
+Something I love about you
+</button>
+
+
+
+<button class="memory">
+🔒
+<br>
+A secret message
+</button>
+
+
+
+</div>
+
+
+
+<p id="memoryText">
+
+</p>
+
+
+
+<button id="vaultNext">
+
+Open next room
+
+</button>
+
+
+
+</div>
+
+
+</section>
+
+<!-- =========================
+NEW SCENE : FUTURE ROOM
+========================= -->
+
+
+<section class="scene" id="future">
+
+
+<div class="system-box">
+
+
+<h1>
+🌌 Future Room
+</h1>
+
+
+<p>
+Scanning future possibilities...
+</p>
+
+
+
+<div class="future-cards">
+
+
+<button class="futureCard">
+☕
+<br>
+Coffee Dates
+</button>
+
+
+<button class="futureCard">
+🎮
+<br>
+Gaming Together
+</button>
+
+
+<button class="futureCard">
+🤗
+<br>
+Future Hug
+</button>
+
+
+<button class="futureCard">
+💋
+<br>
+Future Kiss
+</button>
+
+
+<button class="futureCard">
+🌍
+<br>
+Future Adventures
+</button>
+
+
+
+</div>
+
+
+
+<p id="futureText">
+
+</p>
+
+
+
+<button id="futureNext">
+
+Continue Journey
+
+</button>
+
+
+
+</div>
+
+
+</section>
+<!-- =========================
+SCENE 4 : HIDDEN ROOM
+========================= -->
+
+
+<section class="scene" id="room">
+
+
+<div class="system-box">
+
+
+<h1>
+Inside My Heart 🗝️
+</h1>
+
+
+<p>
+Find the hidden messages
+</p>
+
+
+
+<div class="objects">
+
+
+<div class="object">
+☕
+<span>
+You are sweeter than coffee.
+</span>
+</div>
+
+
+<div class="object">
+🎧
+<span>
+Your voice is my favorite song.
+</span>
+</div>
+
+
+<div class="object">
+🌹
+<span>
+Even roses are jealous.
+</span>
+</div>
+
+
+<div class="object">
+🧸
+<span>
+Cute... but still not you.
+</span>
+</div>
+
+
+
+</div>
+
+
+<button id="roomNext">
+Continue
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- =========================
+SCENE 5 : EXAM
+========================= -->
+
+
+<section class="scene" id="exam">
+
+
+<div class="system-box">
+
+
+<h1>
+Girlfriend Exam 😂
+</h1>
+
+
+<p>
+Who is more stubborn?
+</p>
+
+
+<div class="answers">
+
+
+<button class="examAnswer">
+Me
+</button>
+
+
+<button class="examAnswer">
+You
+</button>
+
+
+<button class="examAnswer">
+Both of us 😂
+</button>
+
+
+</div>
+
+
+
+<p id="examResult"></p>
+
+
+<button id="examNext">
+Finish Exam
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- =========================
+SCENE 6 : REPAIR
+========================= -->
+
+
+<section class="scene" id="repair">
+
+
+<div class="system-box">
+
+
+<h1>
+Repair My Heart 🧩
+</h1>
+
+
+<p>
+Put the pieces together
+</p>
+
+
+
+<div class="brokenHeart">
+
+💔
+
+</div>
+
+
+<button id="repairBtn">
+
+Fix Heart
+
+</button>
+
+
+<p id="repairText"></p>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- =========================
+SCENE 7 : FINAL
+========================= -->
+
+
+<section class="scene" id="final">
+
+
+<div class="system-box finalBox">
+
+
+<h1>
+SYSTEM ERROR
+</h1>
+
+
+<p>
+
+Searching for the most valuable thing...
+
+</p>
+
+
+<h2 id="finalText">
+
+...
+
+</h2>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+</main>
+
+
+
+<script src="js/app.js"></script>
+
+
+</body>
+
+</html>
